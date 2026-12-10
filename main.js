@@ -157,13 +157,15 @@
     });
   }
 
+/* 6. Nice Selectorp */
 
+// Aktifkan Nice Select hanya di luar formulir pembelian
+var nice_Select = $('select').not('#pembelian select');
 
-/* 6. Nice Selectorp  */
-  var nice_Select = $('select');
-    if(nice_Select.length){
-      nice_Select.niceSelect();
-    }
+if (nice_Select.length) {
+    nice_Select.niceSelect();
+}
+
 
  // Brand Active
  $('.brand-active').slick({
