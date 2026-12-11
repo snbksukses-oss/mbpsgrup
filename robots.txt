@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://snbksukses-oss.github.io/mbps_grup/sitemap.xml
