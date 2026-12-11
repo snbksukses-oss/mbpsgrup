@@ -1283,8 +1283,6 @@
                     <option value="QRIS">QRIS</option>
                     <option value="Transfer Bank">Transfer Bank</option>
                     <option value="DANA">DANA</option>
-                    <option value="GoPay">GoPay</option>
-                    <option value="OVO">OVO</option>
                     <option value="Tunai kepada Petugas">Tunai kepada Petugas</option>
                 </select>
                 <div id="detailPembayaran" style="display: none; margin-top: 15px;">
@@ -1577,26 +1575,6 @@ function tampilkanPembayaran() {
                 <div class="payment-info">
                     <h4><i class="fas fa-wallet"></i> Pembayaran DANA</h4>
                     <p><strong>Nomor DANA:</strong> [Nomor DANA]</p>
-                    <p><strong>Atas Nama:</strong> [Nama Pemilik]</p>
-                </div>
-            `;
-            break;
-        // GOPAY
-        case 'GoPay':
-            informasi = `
-                <div class="payment-info">
-                    <h4><i class="fas fa-wallet"></i> Pembayaran GoPay</h4>
-                    <p><strong>Nomor GoPay:</strong> [Nomor GoPay]</p>
-                    <p><strong>Atas Nama:</strong> [Nama Pemilik]</p>
-                </div>
-            `;
-            break;
-        // OVO
-        case 'OVO':
-            informasi = `
-                <div class="payment-info">
-                    <h4><i class="fas fa-wallet"></i> Pembayaran OVO</h4>
-                    <p><strong>Nomor OVO:</strong> [Nomor OVO]</p>
                     <p><strong>Atas Nama:</strong> [Nama Pemilik]</p>
                 </div>
             `;
