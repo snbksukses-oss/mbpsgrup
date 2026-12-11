@@ -3,605 +3,776 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title> MBPS GRUP</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>MBPS GRUP - Layanan Internet WiFi</title>
-	<meta name="description"
-	content="MBPS GRUP menyediakan layanan internet WiFi dengan pilihan paket internet terjangkau dan layanan pemasangan.">
-	<meta name="keywords"
-	content="MBPS GRUP, WiFi, internet, paket WiFi, layanan internet">
-	<meta name="robots" content="index, follow">
+    <meta name="description"
+    content="MBPS GRUP menyediakan layanan internet WiFi dengan pilihan paket internet terjangkau dan layanan pemasangan.">
+    <meta name="keywords"
+    content="MBPS GRUP, WiFi, internet, paket WiFi, layanan internet">
+    <meta name="robots" content="index, follow">
     <link rel="manifest" href="site.webmanifest">
     <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
 
 	<!-- CSS here -->
 	<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
-	<link rel="stylesheet" href="bootstrap.min.css">
-	<link rel="stylesheet" href="owl.carousel.min.css">
-	<link rel="stylesheet" href="slicknav.css">
-	<link rel="stylesheet" href="flaticon.css">
-	<link rel="stylesheet" href="progressbar_barfiller.css">
-	<link rel="stylesheet" href="gijgo.css">
-	<link rel="stylesheet" href="animate.min.css">
-	<link rel="stylesheet" href="animated-headline.css">
-	<link rel="stylesheet" href="magnific-popup.css">
-	<link rel="stylesheet" href="fontawesome-all.min.css">
-	<link rel="stylesheet" href="themify-icons.css">
-	<link rel="stylesheet" href="slick.css">
-	<link rel="stylesheet" href="nice-select.css">
-	<link rel="stylesheet" href="style.css">
-<style>
-/* =====================================
-   FAST.NET - SPACING FIX
-===================================== */
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <link rel="stylesheet" href="bootstrap.min.css">
+        <link rel="stylesheet" href="owl.carousel.min.css">
+        <link rel="stylesheet" href="slicknav.css">
+        <link rel="stylesheet" href="flaticon.css">
+        <link rel="stylesheet" href="progressbar_barfiller.css">
+        <link rel="stylesheet" href="gijgo.css">
+        <link rel="stylesheet" href="animate.min.css">
+        <link rel="stylesheet" href="animated-headline.css">
+        <link rel="stylesheet" href="magnific-popup.css">
+        <link rel="stylesheet" href="fontawesome-all.min.css">
+        <link rel="stylesheet" href="themify-icons.css">
+        <link rel="stylesheet" href="slick.css">
+        <link rel="stylesheet" href="nice-select.css">
+        <link rel="stylesheet" href="style.css">
+        <style>
+        /* =====================================
+        FAST.NET - SPACING FIX
+        ===================================== */
 
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 100px;
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        section.about-low-area,
+        section.service-area,
+        section.pricing-card-area,
+        section.testimonial-area,
+        section.home-blog-area {
+            padding-top: 55px !important;
+            padding-bottom: 55px !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+        }
+
+        .section-padding2,
+        .section-padding30 {
+            padding-top: 55px !important;
+            padding-bottom: 55px !important;
+        }
+
+        .section-tittle.mb-100,
+        .section-tittle.mb-90 {
+            margin-bottom: 35px !important;
+        }
+
+        .about-caption.mb-50 {
+            margin-bottom: 20px !important;
+        }
+
+        .service-area.pb-bottom {
+            padding-bottom: 45px !important;
+        }
+
+        .latest-wrapper {
+            margin-top: 15px !important;
+            margin-bottom: 15px !important;
+        }
+
+        .latest-height {
+            min-height: 250px !important;
+            height: auto !important;
+        }
+
+        .home-blog-area .blog-img {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .home-blog-area .blog-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-img img,
+        .about-img2 img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 14px;
+        }
+
+        /* =====================================
+        PACKAGE IMAGE
+        ===================================== */
+
+        .single-card {
+            height: 100%;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #fff;
+            box-shadow: 0 5px 25px rgba(0,0,0,.06);
+        }
+
+        .package-image {
+            width: 100%;
+            height: 190px;
+            overflow: hidden;
+        }
+
+        .package-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .4s;
+        }
+
+        .single-card:hover .package-image img {
+            transform: scale(1.06);
+        }
+
+        .single-card .card-top {
+            padding: 20px 15px 10px;
+        }
+
+        .single-card .card-mid {
+            padding: 12px;
+        }
+
+        .single-card .card-bottom {
+            padding: 15px 20px 25px;
+        }
+
+        .single-card .card-bottom ul {
+            padding-left: 0;
+            list-style: none;
+        }
+
+        .single-card .card-bottom li {
+            padding: 7px 0;
+        }
+
+        /* =====================================
+        PROMOTION
+        ===================================== */
+
+        .promo-text {
+            background: linear-gradient(120deg, #102d70, #087ee5);
+            color: white;
+            padding: 40px 25px;
+            border-radius: 14px;
+            text-align: center;
+        }
+
+        .promo-text h2,
+        .promo-text p {
+            color: white;
+        }
+
+        .promo-text h2 {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        /* =====================================
+        WHATSAPP ORDER FORM
+        ===================================== */
+
+        .order-section {
+            padding: 55px 0;
+            background: #f4f8ff;
+        }
+
+        .order-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,.06);
+        }
+
+        .order-box input,
+        .order-box select,
+        .order-box textarea {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            outline: none;
+        }
+
+        .order-box input:focus,
+        .order-box select:focus,
+        .order-box textarea:focus {
+            border-color: #087ee5;
+        }
+
+        .whatsapp-order {
+            width: 100%;
+            border: 0;
+            border-radius: 8px;
+            padding: 14px;
+            background: #20bd65;
+            color: white;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .whatsapp-order:hover {
+            background: #159d50;
+        }
+
+        /* MOBILE */
+        @media (max-width: 767px) {
+            section.about-low-area,
+            section.service-area,
+            section.pricing-card-area,
+            section.testimonial-area,
+            section.home-blog-area,
+            .section-padding2,
+            .section-padding30 {
+                padding-top: 35px !important;
+                padding-bottom: 35px !important;
+            }
+
+            .package-image {
+                height: 180px;
+            }
+
+            .promo-text h2 {
+                font-size: 23px;
+            }
+
+            .order-box {
+                padding: 20px;
+            }
+        }
+
+        /* MODAL PEMBELIAN WIFI */
+        #pembelian {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            width: 100%;
+            height: 100%;
+            padding: 20px;
+            background: rgba(5, 12, 28, 0.75);
+            backdrop-filter: blur(5px);
+
+            justify-content: center;
+            align-items: center;
+            overflow-y: auto;
+        }
+
+        #pembelian.form-active {
+            display: flex;
+            animation: modalFade .25s ease;
+        }
+
+        #pembelian .container {
+            width: 100%;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        #pembelian .row {
+            justify-content: center;
+        }
+
+        #pembelian .col-lg-7 {
+            width: 100%;
+            max-width: 650px;
+            flex: 0 0 100%;
+        }
+
+        #pembelian .order-box {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 15px 50px rgba(0,0,0,.25);
+            position: relative;
+        }
+
+        #pembelian .text-center {
+            margin-bottom: 20px;
+        }
+
+        #pembelian label {
+            display: block;
+            margin: 12px 0 7px;
+            font-weight: 600;
+        }
+
+        #pembelian input,
+        #pembelian select,
+        #pembelian textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #dce2eb;
+            border-radius: 7px;
+            margin-bottom: 8px;
+        }
+
+        #pembelian .whatsapp-order {
+            width: 100%;
+            margin-top: 15px;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            background: #25D366;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        #pembelian .close-order {
+            position: absolute;
+            right: 20px;
+            top: 18px;
+            width: 35px;
+            height: 35px;
+            border: none;
+            border-radius: 7px;
+            background: #edf0f5;
+            font-size: 23px;
+            cursor: pointer;
+        }
+
+        @keyframes modalFade {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @media(max-width: 576px) {
+            #pembelian {
+                padding: 12px;
+            }
+
+            #pembelian .order-box {
+                padding: 22px 17px;
+            }
+
+            #pembelian h2 {
+                font-size: 23px;
+                padding-right: 20px;
+            }
+        }
+
+        /* =================================
+        RAPATKAN TEKS PAKET WIFI
+        ================================= */
+
+        .single-card .card-bottom {
+            padding: 15px 20px 20px !important;
+        }
+
+        .single-card .card-bottom ul {
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        .single-card .card-bottom ul li {
+            padding: 4px 0 !important;
+            margin: 0 !important;
+            line-height: 1.4 !important;
+            font-size: 15px;
+        }
+
+        .single-card .card-top {
+            padding: 15px 10px !important;
+        }
+
+        .single-card .card-mid {
+            padding: 12px 10px !important;
+        }
+
+        .single-card .card-mid h4 {
+            margin: 0 !important;
+        }
+
+        .single-card .borders-btn {
+            margin-top: 12px !important;
+        }
+
+        /* Tinggi kartu seragam */
+        .single-card {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .single-card .card-bottom {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Tampilan HP */
+        @media (max-width: 767px) {
+            .single-card .card-bottom ul li {
+                padding: 3px 0 !important;
+                font-size: 14px;
+            }
+        }
+
+        /* =====================================
+        MODAL PEMBELIAN WIFI
+        ===================================== */
+
+        #pembelian {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 999999;
+
+            width: 100%;
+            height: 100%;
+            padding: 20px;
+
+            background: rgba(8, 15, 30, 0.78);
+            backdrop-filter: blur(5px);
+
+            justify-content: center;
+            align-items: center;
+        }
+
+        #pembelian.form-active {
+            display: flex;
+        }
+
+        /* KOTAK MODAL */
+
+        .order-modal {
+            width: 100%;
+            max-width: 650px;
+            max-height: 90vh;
+
+            background: #ffffff;
+            border-radius: 13px;
+
+            overflow-y: auto;
+            overflow-x: hidden;
+
+            box-shadow: 0 15px 50px rgba(0,0,0,.25);
+
+            animation: modalMasuk .3s ease;
+        }
+
+        /* HEADER */
+
+        .order-header {
+            position: sticky;
+            top: 0;
+            z-index: 5;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 20px 25px;
+
+            background: #ffffff;
+            border-bottom: 1px solid #e5e9f0;
+        }
+
+        .order-header h3 {
+            margin: 0;
+            font-size: 20px;
+            color: #17243a;
+            font-weight: 700;
+        }
+
+        .close-order {
+            width: 35px;
+            height: 35px;
+
+            border: none;
+            border-radius: 7px;
+
+            background: #f0f2f5;
+            color: #555;
+
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        .close-order:hover {
+            background: #ffe5e5;
+            color: #ef3030;
+        }
+
+        /* BODY */
+
+        .order-body {
+            padding: 22px 25px 25px;
+        }
+
+        .order-description {
+            color: #778398;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        /* FORM */
+
+        #formPembelian {
+            width: 100%;
+        }
+
+        #formPembelian .form-group {
+            display: block;
+            width: 100%;
+            margin-bottom: 16px;
+        }
+
+        #formPembelian label {
+            display: block;
+            width: 100%;
+
+            margin-bottom: 7px;
+
+            color: #303846;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        #formPembelian input,
+        #formPembelian select,
+        #formPembelian textarea {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            box-sizing: border-box;
+
+            padding: 12px 15px;
+
+            border: 1px solid #d9e0ea;
+            border-radius: 8px;
+
+            background: #ffffff;
+            color: #303846;
+
+            font-size: 14px;
+            outline: none;
+            margin: 0;
+        }
+
+        #formPembelian input,
+        #formPembelian select {
+            height: 48px;
+        }
+
+        #formPembelian textarea {
+            resize: vertical;
+            min-height: 75px;
+        }
+
+        #formPembelian input:focus,
+        #formPembelian select:focus,
+        #formPembelian textarea:focus {
+            border-color: #087ee5;
+            box-shadow: 0 0 0 3px rgba(8,126,229,.10);
+        }
+
+        /* WHATSAPP BUTTON */
+
+        #formPembelian .whatsapp-order {
+            width: 100%;
+            padding: 14px;
+
+            border: none;
+            border-radius: 8px;
+
+            background: #25D366;
+            color: white;
+
+            font-size: 15px;
+            font-weight: 700;
+
+            cursor: pointer;
+            transition: .2s;
+        }
+
+        #formPembelian .whatsapp-order:hover {
+            background: #1eaf54;
+        }
+
+        /* ANIMATION */
+
+        @keyframes modalMasuk {
+            from {
+                opacity: 0;
+                transform: translateY(-15px) scale(.98);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* MOBILE */
+
+        @media(max-width: 576px) {
+
+            #pembelian {
+                padding: 12px;
+            }
+
+            .order-modal {
+                max-height: 94vh;
+            }
+
+            .order-header {
+                padding: 16px;
+            }
+
+            .order-header h3 {
+                font-size: 17px;
+            }
+
+            .order-body {
+                padding: 18px 16px;
+            }
+        }
+        /* PERBAIKAN POSISI PAKET DAN ALAMAT */
+
+        #formPembelian .form-group {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: stretch !important;
+            width: 100% !important;
+            margin-bottom: 18px !important;
+        }
+
+        #formPembelian .form-group label {
+            display: block !important;
+            width: 100% !important;
+            margin-bottom: 8px !important;
+        }
+
+        #formPembelian .form-group select,
+        #formPembelian .form-group textarea,
+        #formPembelian .form-group input {
+            display: block !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+            margin: 0 !important;
+        }
+
+        .payment-info {
+    background: #f5f8ff;
+    border: 1px solid #dce5f5;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 10px;
 }
 
-section.about-low-area,
-section.service-area,
-section.pricing-card-area,
-section.testimonial-area,
-section.home-blog-area {
-    padding-top: 55px !important;
-    padding-bottom: 55px !important;
-    margin-top: 0 !important;
-    margin-bottom: 0 !important;
+.payment-info h4 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #164a8a;
 }
 
-.section-padding2,
-.section-padding30 {
-    padding-top: 55px !important;
-    padding-bottom: 55px !important;
-}
-
-.section-tittle.mb-100,
-.section-tittle.mb-90 {
-    margin-bottom: 35px !important;
-}
-
-.about-caption.mb-50 {
-    margin-bottom: 20px !important;
-}
-
-.service-area.pb-bottom {
-    padding-bottom: 45px !important;
-}
-
-.latest-wrapper {
-    margin-top: 15px !important;
-    margin-bottom: 15px !important;
-}
-
-.latest-height {
-    min-height: 250px !important;
-    height: auto !important;
-}
-
-.home-blog-area .blog-img {
-    height: 220px;
-    overflow: hidden;
-}
-
-.home-blog-area .blog-img img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.about-img img,
-.about-img2 img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 14px;
-}
-
-/* =====================================
-   PACKAGE IMAGE
-===================================== */
-
-.single-card {
-    height: 100%;
-    overflow: hidden;
-    border-radius: 12px;
-    background: #fff;
-    box-shadow: 0 5px 25px rgba(0,0,0,.06);
-}
-
-.package-image {
-    width: 100%;
-    height: 190px;
-    overflow: hidden;
-}
-
-.package-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: .4s;
-}
-
-.single-card:hover .package-image img {
-    transform: scale(1.06);
-}
-
-.single-card .card-top {
-    padding: 20px 15px 10px;
-}
-
-.single-card .card-mid {
-    padding: 12px;
-}
-
-.single-card .card-bottom {
-    padding: 15px 20px 25px;
-}
-
-.single-card .card-bottom ul {
-    padding-left: 0;
-    list-style: none;
-}
-
-.single-card .card-bottom li {
-    padding: 7px 0;
-}
-
-/* =====================================
-   PROMOTION
-===================================== */
-
-.promo-text {
-    background: linear-gradient(120deg, #102d70, #087ee5);
-    color: white;
-    padding: 40px 25px;
-    border-radius: 14px;
-    text-align: center;
-}
-
-.promo-text h2,
-.promo-text p {
-    color: white;
-}
-
-.promo-text h2 {
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-
-/* =====================================
-   WHATSAPP ORDER FORM
-===================================== */
-
-.order-section {
-    padding: 55px 0;
-    background: #f4f8ff;
-}
-
-.order-box {
-    background: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 25px rgba(0,0,0,.06);
-}
-
-.order-box input,
-.order-box select,
-.order-box textarea {
-    width: 100%;
-    padding: 13px 15px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    margin-bottom: 15px;
-    outline: none;
-}
-
-.order-box input:focus,
-.order-box select:focus,
-.order-box textarea:focus {
-    border-color: #087ee5;
-}
-
-.whatsapp-order {
-    width: 100%;
-    border: 0;
-    border-radius: 8px;
-    padding: 14px;
-    background: #20bd65;
-    color: white;
-    font-weight: 700;
-    cursor: pointer;
-}
-
-.whatsapp-order:hover {
-    background: #159d50;
-}
-
-/* MOBILE */
-@media (max-width: 767px) {
-    section.about-low-area,
-    section.service-area,
-    section.pricing-card-area,
-    section.testimonial-area,
-    section.home-blog-area,
-    .section-padding2,
-    .section-padding30 {
-        padding-top: 35px !important;
-        padding-bottom: 35px !important;
-    }
-
-    .package-image {
-        height: 180px;
-    }
-
-    .promo-text h2 {
-        font-size: 23px;
-    }
-
-    .order-box {
-        padding: 20px;
-    }
-}
-
-/* MODAL PEMBELIAN WIFI */
-#pembelian {
-    display: none;
-    position: fixed;
-    inset: 0;
-    z-index: 99999;
-    width: 100%;
-    height: 100%;
-    padding: 20px;
-    background: rgba(5, 12, 28, 0.75);
-    backdrop-filter: blur(5px);
-
-    justify-content: center;
-    align-items: center;
-    overflow-y: auto;
-}
-
-#pembelian.form-active {
-    display: flex;
-    animation: modalFade .25s ease;
-}
-
-#pembelian .container {
-    width: 100%;
-    max-width: 650px;
-    margin: auto;
-}
-
-#pembelian .row {
-    justify-content: center;
-}
-
-#pembelian .col-lg-7 {
-    width: 100%;
-    max-width: 650px;
-    flex: 0 0 100%;
-}
-
-#pembelian .order-box {
-    background: #fff;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 15px 50px rgba(0,0,0,.25);
-    position: relative;
-}
-
-#pembelian .text-center {
-    margin-bottom: 20px;
-}
-
-#pembelian label {
-    display: block;
-    margin: 12px 0 7px;
-    font-weight: 600;
-}
-
-#pembelian input,
-#pembelian select,
-#pembelian textarea {
-    width: 100%;
-    padding: 12px 15px;
-    border: 1px solid #dce2eb;
-    border-radius: 7px;
+.payment-info p {
     margin-bottom: 8px;
+    font-size: 14px;
+    color: #333;
 }
 
-#pembelian .whatsapp-order {
-    width: 100%;
-    margin-top: 15px;
-    padding: 14px;
-    border: none;
+.payment-info img {
+    display: block;
+    margin: 12px auto;
     border-radius: 8px;
-    background: #25D366;
-    color: white;
-    font-weight: 600;
+}
+/* KOTAK KEUNGGULAN BISA DIKLIK */
+.single-services {
     cursor: pointer;
+    transition: all 0.3s ease;
 }
 
-#pembelian .close-order {
-    position: absolute;
-    right: 20px;
-    top: 18px;
-    width: 35px;
-    height: 35px;
-    border: none;
-    border-radius: 7px;
-    background: #edf0f5;
-    font-size: 23px;
-    cursor: pointer;
+.single-services:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
 }
 
-@keyframes modalFade {
-    from { opacity: 0; }
-    to { opacity: 1; }
-}
-
-@media(max-width: 576px) {
-    #pembelian {
-        padding: 12px;
-    }
-
-    #pembelian .order-box {
-        padding: 22px 17px;
-    }
-
-    #pembelian h2 {
-        font-size: 23px;
-        padding-right: 20px;
-    }
-}
-
-/* =================================
-   RAPATKAN TEKS PAKET WIFI
-================================= */
-
-.single-card .card-bottom {
-    padding: 15px 20px 20px !important;
-}
-
-.single-card .card-bottom ul {
-    margin: 0 !important;
-    padding: 0 !important;
-}
-
-.single-card .card-bottom ul li {
-    padding: 4px 0 !important;
-    margin: 0 !important;
-    line-height: 1.4 !important;
-    font-size: 15px;
-}
-
-.single-card .card-top {
-    padding: 15px 10px !important;
-}
-
-.single-card .card-mid {
-    padding: 12px 10px !important;
-}
-
-.single-card .card-mid h4 {
-    margin: 0 !important;
-}
-
-.single-card .borders-btn {
-    margin-top: 12px !important;
-}
-
-/* Tinggi kartu seragam */
-.single-card {
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-}
-
-.single-card .card-bottom {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-
-/* Tampilan HP */
-@media (max-width: 767px) {
-    .single-card .card-bottom ul li {
-        padding: 3px 0 !important;
-        font-size: 14px;
-    }
-}
-
-/* =====================================
-   MODAL PEMBELIAN WIFI
-===================================== */
-
-#pembelian {
+/* LATAR POPUP */
+.info-overlay {
     display: none;
     position: fixed;
     inset: 0;
-    z-index: 999999;
-
-    width: 100%;
-    height: 100%;
-    padding: 20px;
-
-    background: rgba(8, 15, 30, 0.78);
-    backdrop-filter: blur(5px);
-
+    background: rgba(0,0,0,0.65);
+    z-index: 99999;
     justify-content: center;
     align-items: center;
+    padding: 20px;
 }
 
-#pembelian.form-active {
-    display: flex;
-}
-
-/* KOTAK MODAL */
-
-.order-modal {
+/* POPUP */
+.info-popup {
+    position: relative;
+    background: #fff;
     width: 100%;
-    max-width: 650px;
-    max-height: 90vh;
-
-    background: #ffffff;
-    border-radius: 13px;
-
-    overflow-y: auto;
-    overflow-x: hidden;
-
-    box-shadow: 0 15px 50px rgba(0,0,0,.25);
-
-    animation: modalMasuk .3s ease;
+    max-width: 480px;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.2);
+    animation: popupMasuk 0.3s ease;
 }
 
-/* HEADER */
-
-.order-header {
-    position: sticky;
-    top: 0;
-    z-index: 5;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    padding: 20px 25px;
-
-    background: #ffffff;
-    border-bottom: 1px solid #e5e9f0;
+/* IKON */
+.info-icon {
+    font-size: 55px;
+    color: #f04444;
+    margin-bottom: 15px;
 }
 
-.order-header h3 {
-    margin: 0;
-    font-size: 20px;
-    color: #17243a;
-    font-weight: 700;
+/* JUDUL */
+.info-popup h3 {
+    color: #142b5e;
+    font-size: 24px;
+    margin-bottom: 15px;
 }
 
-.close-order {
-    width: 35px;
-    height: 35px;
+/* DESKRIPSI */
+.info-popup p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+}
 
+/* TOMBOL TUTUP */
+.info-close {
+    position: absolute;
+    top: 10px;
+    right: 17px;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    cursor: pointer;
+    color: #555;
+}
+
+/* TOMBOL MENGERTI */
+.info-button {
+    margin-top: 15px;
+    padding: 12px 30px;
     border: none;
     border-radius: 7px;
-
-    background: #f0f2f5;
-    color: #555;
-
-    font-size: 25px;
-    cursor: pointer;
-}
-
-.close-order:hover {
-    background: #ffe5e5;
-    color: #ef3030;
-}
-
-/* BODY */
-
-.order-body {
-    padding: 22px 25px 25px;
-}
-
-.order-description {
-    color: #778398;
-    font-size: 14px;
-    margin-bottom: 20px;
-}
-
-/* FORM */
-
-#formPembelian {
-    width: 100%;
-}
-
-#formPembelian .form-group {
-    display: block;
-    width: 100%;
-    margin-bottom: 16px;
-}
-
-#formPembelian label {
-    display: block;
-    width: 100%;
-
-    margin-bottom: 7px;
-
-    color: #303846;
-    font-size: 14px;
-    font-weight: 600;
-}
-
-#formPembelian input,
-#formPembelian select,
-#formPembelian textarea {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-
-    padding: 12px 15px;
-
-    border: 1px solid #d9e0ea;
-    border-radius: 8px;
-
-    background: #ffffff;
-    color: #303846;
-
-    font-size: 14px;
-    outline: none;
-    margin: 0;
-}
-
-#formPembelian input,
-#formPembelian select {
-    height: 48px;
-}
-
-#formPembelian textarea {
-    resize: vertical;
-    min-height: 75px;
-}
-
-#formPembelian input:focus,
-#formPembelian select:focus,
-#formPembelian textarea:focus {
-    border-color: #087ee5;
-    box-shadow: 0 0 0 3px rgba(8,126,229,.10);
-}
-
-/* WHATSAPP BUTTON */
-
-#formPembelian .whatsapp-order {
-    width: 100%;
-    padding: 14px;
-
-    border: none;
-    border-radius: 8px;
-
-    background: #25D366;
+    background: linear-gradient(90deg, #ed174c, #ff4b36);
     color: white;
-
-    font-size: 15px;
-    font-weight: 700;
-
     cursor: pointer;
-    transition: .2s;
 }
 
-#formPembelian .whatsapp-order:hover {
-    background: #1eaf54;
-}
-
-/* ANIMATION */
-
-@keyframes modalMasuk {
+/* ANIMASI */
+@keyframes popupMasuk {
     from {
         opacity: 0;
-        transform: translateY(-15px) scale(.98);
+        transform: translateY(20px) scale(0.95);
     }
 
     to {
@@ -609,59 +780,9 @@ section.home-blog-area {
         transform: translateY(0) scale(1);
     }
 }
-
-/* MOBILE */
-
-@media(max-width: 576px) {
-
-    #pembelian {
-        padding: 12px;
-    }
-
-    .order-modal {
-        max-height: 94vh;
-    }
-
-    .order-header {
-        padding: 16px;
-    }
-
-    .order-header h3 {
-        font-size: 17px;
-    }
-
-    .order-body {
-        padding: 18px 16px;
-    }
-}
-/* PERBAIKAN POSISI PAKET DAN ALAMAT */
-
-#formPembelian .form-group {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: stretch !important;
-    width: 100% !important;
-    margin-bottom: 18px !important;
-}
-
-#formPembelian .form-group label {
-    display: block !important;
-    width: 100% !important;
-    margin-bottom: 8px !important;
-}
-
-#formPembelian .form-group select,
-#formPembelian .form-group textarea,
-#formPembelian .form-group input {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    box-sizing: border-box !important;
-    margin: 0 !important;
-}
-</style>
-</head>
-<body>
+        </style>
+    </head>
+    <body>
     <!-- ? Preloader Start -->
     <div id="preloader-active">
         <div class="preloader d-flex align-items-center justify-content-center">
@@ -674,11 +795,9 @@ section.home-blog-area {
         </div>
     </div>
     <!-- Preloader Start -->
-  
-<header>
-    <div class="header-area header-transparent">
-        <div class="main-header">
-
+    <header>
+        <div class="header-area header-transparent">
+            <div class="main-header">
             <!-- HEADER TOP -->
             <div class="header-top d-none d-lg-block">
                 <div class="container-fluid">
@@ -688,16 +807,20 @@ section.home-blog-area {
                                 <li>Call Us: 0813-635-0605</li>
                                 <li>0822-1741-9427</li>
                             </ul>
+                            <div class="header-social">
+                                <ul>
+                                    <li><a href="https://www.facebook.com/dapit.suling.2025"><i class="fab fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                </ul>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-
             <!-- HEADER BOTTOM -->
             <div class="header-bottom header-sticky">
                 <div class="container-fluid">
                     <div class="row align-items-center">
-
                         <!-- LOGO -->
                         <div class="col-xl-2 col-lg-2">
                             <div class="logo">
@@ -708,119 +831,67 @@ section.home-blog-area {
                                 </a>
                             </div>
                         </div>
-
                         <!-- MENU -->
                         <div class="col-xl-10 col-lg-10">
-
                             <div class="menu-wrapper d-flex align-items-center justify-content-end">
-
                                 <div class="main-menu d-none d-lg-block">
                                     <nav>
                                         <ul id="navigation">
-
-                                            <li>
-                                                <a href="#home">Home</a>
-                                            </li>
-
-                                            <li>
-                                                <a href="#about">About</a>
-                                            </li>
-
-                                            <li>
-                                                <a href="#paket">Package</a>
-                                            </li>
-
-                                            <li>
-                                                <a href="#features">Features</a>
-                                            </li>
-
-                                            <li>
-                                                <a href="#blog">Blog</a>
-                                            </li>
-
-                                            <li>
-                                                <a href="#pembelian">Contact</a>
-                                            </li>
-
+                                            <li><a href="index.html">Home</a></li>
+                                            <li><a href="#about">About</a></li>
+                                            <li><a href="#paket">Package</a></li>
+                                            <li><a href="#promosi">Promosi</a></li>
+                                            <li><a href="#blog">Blog</a></li>
+                                            <li><a href="#footer">Contact</a></li>
                                         </ul>
                                     </nav>
                                 </div>
-
                                <!-- TOMBOL BELI PAKET -->
                                 <div class="header-right-btn d-none d-lg-block ml-30">
-                                    <a href="#paket" class="btn header-btn">
-                                        Beli Paket
-                                    </a>
+                                    <a href="#paket" class="btn header-btn">Beli Paket</a>
                                 </div>
-
                             </div>
                         </div>
-
                         <!-- MOBILE MENU -->
                         <div class="col-12">
                             <div class="mobile_menu d-block d-lg-none"></div>
                         </div>
-
                     </div>
                 </div>
             </div>
-
         </div>
     </div>
 </header>
-
-   
 <main>
-
 <!-- HERO PROMOSI -->
 <div class="slider-area">
     <div class="slider-active">
-
         <div class="single-slider slider-height d-flex align-items-center"
         style="background-image:linear-gradient(90deg,rgba(5,20,55,.85),rgba(5,20,55,.25)),url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1920&q=85');background-size:cover;background-position:center;">
-
             <div class="container">
                 <div class="row">
                     <div class="col-xl-7 col-lg-8 col-md-10">
-
                         <div class="hero__caption">
-
-                            <span style="color:white;font-weight:bold">
-                                INTERNET SERVICE MBPS GRUP
-                            </span>
-
-                            <h1 style="color:white">
-                                Internet Cepat, Harga Bersahabat!
-                            </h1>
-
+                            <span style="color:white;font-weight:bold">INTERNET SERVICE MBPS GRUP</span>
+                            <h1 style="color:white">Internet Cepat, Harga Bersahabat!</h1>
                             <p style="color:white">
                                 Nikmati internet cepat dan stabil untuk
                                 belajar, bekerja, bermain game, dan
-                                streaming bersama keluarga.
-                            </p>
-
+                                streaming bersama keluarga.</p>
                             <div class="hero__btn">
-                                <a href="#paket" class="btn hero-btn mb-10">
-                                    Lihat Paket Internet
-                                </a>
+                                <a href="#paket" class="btn hero-btn mb-10">Lihat Paket Internet</a>
                             </div>
-
                         </div>
-
                     </div>
                 </div>
             </div>
         </div>
-
     </div>
 </div>
-
-
 <!-- TENTANG -->
-<section class="about-low-area">
+<section class="about-low-area" id="about">
     <div class="container">
         <div class="row align-items-center">
-
             <div class="col-lg-5 col-md-6">
                 <div class="about-img">
                     <img
@@ -828,605 +899,455 @@ section.home-blog-area {
                     alt="Router WiFi Fast.net">
                 </div>
             </div>
-
             <div class="col-lg-6 col-md-6">
                 <div class="about-caption">
-
                     <div class="section-tittle">
                         <span>Tentang MBPS GRUP</span>
-
-                        <h2>
-                            Solusi Internet untuk Rumah dan Bisnis
-                        </h2>
+                        <h2>Solusi Internet untuk Rumah dan Bisnis</h2>
                     </div>
-
-                    <p>
-                        MBPS GRUP hadir untuk memenuhi kebutuhan internet
+                    <p>MBPS GRUP hadir untuk memenuhi kebutuhan internet
                         Anda dengan pilihan paket menarik dan harga
-                        yang bersahabat.
-                    </p>
-
-                    <p>
-                        Nikmati kemudahan mengakses informasi,
+                        yang bersahabat.</p>
+                    <p>Nikmati kemudahan mengakses informasi,
                         bekerja dari rumah, belajar online,
-                        hingga hiburan digital.
-                    </p>
-
-                    <a href="#pembelian" class="btn">
-                        Berlangganan Sekarang
-                    </a>
-
+                        hingga hiburan digital.</p>
+                    <a href="#paket" class="btn">Berlangganan Sekarang</a>
                 </div>
             </div>
-
         </div>
     </div>
 </section>
-
-
 <!-- KEUNGGULAN -->
 <section class="service-area">
     <div class="container">
-
         <div class="row align-items-center">
-
             <div class="col-lg-6">
                 <div class="section-tittle">
-
                     <span>Keunggulan Kami</span>
-
-                    <h2>
-                        Nikmati Pengalaman Internet yang Lebih Baik
-                    </h2>
-
-                    <p>
-                        Pilihan layanan internet untuk menunjang
-                        kebutuhan digital setiap hari.
-                    </p>
-
-                    <a href="#paket" class="btn mt-20">
-                        Pilih Paket
-                    </a>
-
+                    <h2>Nikmati Pengalaman Internet yang Lebih Baik</h2>
+                    <p>Pilihan layanan internet untuk menunjang
+                        kebutuhan digital setiap hari.</p>
+                    <a href="#paket" class="btn mt-20">Pilih Paket</a>
                 </div>
             </div>
-
-			<div class="col-lg-6">
-                <div class="row">
-
-                    <div class="col-6">
-                        <div class="single-services mb-30 text-center">
-                            <i class="flaticon-null"></i>
-                            <p>Jangkauan Jaringan</p>
-                        </div>
+            <div class="col-lg-6">
+            <div class="row">
+                <div class="col-6">
+                    <div class="single-services mb-30 text-center"
+                        onclick="tampilkanInfo('jaringan')"
+                        role="button" tabindex="0">
+                        <i class="bi bi-broadcast-pin"></i>
+                        <p>Jangkauan Jaringan</p>
                     </div>
-
-                    <div class="col-6">
-                        <div class="single-services mb-30 text-center">
-                            <i class="flaticon-null-1"></i>
-                            <p>Dukungan Pelanggan</p>
-                        </div>
-                    </div>
-
-                    <div class="col-6">
-                        <div class="single-services mb-30 text-center">
-                            <i class="flaticon-null-2"></i>
-                            <p>Harga Bersahabat</p>
-                        </div>
-                    </div>
-
-                    <div class="col-6">
-                        <div class="single-services mb-30 text-center">
-                            <i class="flaticon-null-3"></i>
-                            <p>Internet Cepat</p>
-                        </div>
-                    </div>
-
                 </div>
+
+                <div class="col-6">
+                    <div class="single-services mb-30 text-center"
+                        onclick="tampilkanInfo('pelanggan')"
+                        role="button" tabindex="0">
+                        <i class="bi bi-headset"></i>
+                        <p>Dukungan Pelanggan</p>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="single-services mb-30 text-center"
+                        onclick="tampilkanInfo('harga')"
+                        role="button" tabindex="0">
+                        <i class="bi bi-wallet2"></i>
+                        <p>Harga Bersahabat</p>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="single-services mb-30 text-center"
+                        onclick="tampilkanInfo('internet')"
+                        role="button" tabindex="0">
+                        <i class="bi bi-wifi"></i>
+                        <p>Internet Cepat</p>
+                    </div>
+                </div>
+
             </div>
+        </div>
         </div>
     </div>
 </section>
-
-
 <!-- PAKET INTERNET -->
 <section class="pricing-card-area" id="paket">
     <div class="container">
-
         <div class="row justify-content-center">
             <div class="col-lg-8">
                 <div class="section-tittle text-center mb-35">
-
                     <span>Pilihan Paket Internet</span>
-
-                    <h2>
-                        Pilih Paket WiFi Sesuai Kebutuhan Anda
-                    </h2>
-
-                    <p>
-                        Berbagai pilihan paket internet dengan harga
-                        yang sesuai kebutuhan Anda.
-                    </p>
-
+                    <h2>Pilih Paket WiFi Sesuai Kebutuhan Anda</h2>
+                    <p>Berbagai pilihan paket internet dengan harga
+                        yang sesuai kebutuhan Anda.</p>
                 </div>
             </div>
         </div>
-
         <div class="row">
-
             <!-- PAKET 1 -->
             <div class="col-xl-4 col-lg-4 col-md-6 mb-30">
-
                 <div class="single-card text-center">
-
                     <div class="package-image">
                         <img
                         src="https://images.unsplash.com/photo-1606904825846-647eb07f5be2?auto=format&fit=crop&w=800&q=85"
                         alt="Paket WiFi Hemat">
                     </div>
-
                     <div class="card-top">
                         <p>Paket Hemat</p>
                         <h4>Internet Keluarga</h4>
                     </div>
-
                     <div class="card-mid">
                         <h4>Rp150.000 <span>/ bulan</span></h4>
                     </div>
-
                     <div class="card-bottom">
-
                         <ul>
                             <li>Cocok untuk 2-3 perangkat</li>
                             <li>Browsing dan media sosial</li>
                             <li>Streaming ringan</li>
                             <li>Dukungan pelanggan</li>
                         </ul>
-
                         <a href="#pembelian"
                         class="borders-btn"
                         onclick="pilihPaket('Paket Hemat - 10 Mbps - Rp150.000')">
                             Beli Paket
                         </a>
-
                     </div>
-
                 </div>
             </div>
-
-
             <!-- PAKET 2 -->
             <div class="col-xl-4 col-lg-4 col-md-6 mb-30">
-
                 <div class="single-card text-center">
-
                     <div class="package-image">
                         <img
                         src="https://www.idn.id/wp-content/uploads/2026/01/Featured-image-artikel-wifi-kantor-1536x960.jpg"
                         alt="Paket WiFi Favorit">
                     </div>
-
                     <div class="card-top">
                         <p>Paket Favorit</p>
                         <h4>Internet Keluarga Plus</h4>
                     </div>
-
                     <div class="card-mid">
                         <h4>Rp200.000 <span>/ bulan</span></h4>
                     </div>
-
                     <div class="card-bottom">
-
                         <ul>
                             <li>Cocok untuk 4-6 perangkat</li>
                             <li>Streaming video</li>
                             <li>Belajar dan bekerja online</li>
                             <li>Dukungan pelanggan</li>
                         </ul>
-
                         <a href="#pembelian"
                         class="borders-btn"
                         onclick="pilihPaket('Paket Favorit - 20 Mbps - Rp200.000')">
                             Beli Paket
                         </a>
-
                     </div>
-
                 </div>
             </div>
-
-
             <!-- PAKET 3 -->
             <div class="col-xl-4 col-lg-4 col-md-6 mb-30">
-
                 <div class="single-card text-center">
-
                     <div class="package-image">
                         <img
                         src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=85"
                         alt="Paket WiFi Premium">
                     </div>
-
                     <div class="card-top">
                         <p>Paket Premium</p>
                         <h4>Internet Super Cepat</h4>
                     </div>
-
                     <div class="card-mid">
                         <h4>Rp300.000 <span>/ bulan</span></h4>
                     </div>
-
                     <div class="card-bottom">
-
                         <ul>
-
                             <li>Cocok untuk banyak perangkat</li>
                             <li>Gaming dan streaming</li>
                             <li>Aktivitas bisnis online</li>
                             <li>Dukungan pelanggan</li>
                         </ul>
-
                         <a href="#pembelian"
                         class="borders-btn"
                         onclick="pilihPaket('Paket Premium - 50 Mbps - Rp300.000')">
                             Beli Paket
                         </a>
-
                     </div>
-
                 </div>
             </div>
-
         </div>
     </div>
 </section>
-
-
 <!-- PROMOSI -->
 <section style="padding:20px 0">
     <div class="container">
-
         <div class="promo-text">
-
-            <h2>
-                PROMO INTERNET MBPS GRUP
-            </h2>
-
+            <h2>PROMO INTERNET MBPS GRUP</h2>
             <p>
                 Saatnya beralih ke internet yang mendukung
                 produktivitas dan hiburan keluarga Anda.
                 Pilih paket favorit dan hubungi kami sekarang!
             </p>
-
             <a href="#pembelian"
             class="btn"
-            style="background:white;color:#087ee5">
+            style="background:white;color:#e50808">
                 Dapatkan Penawaran
             </a>
-
         </div>
-
     </div>
 </section>
-
-
 <!-- PROMOSI WIFI -->
 <section class="about-area2 testimonial-area" id="promosi">
     <div class="container">
-
         <div class="row align-items-center">
-
             <!-- KONTEN PROMOSI -->
             <div class="col-lg-6">
-
                 <div class="section-tittle mb-30">
-
                     <span>Promo Spesial MBPS GRUP</span>
-
-                    <h2>
-                        Internet Cepat, Harga Bersahabat!
-                    </h2>
-
+                    <h2>Internet Cepat, Harga Bersahabat!</h2>
                 </div>
-
                 <div class="testimonial-caption">
-
                     <p>
                         Nikmati pengalaman internet tanpa batas bersama
                         MBPS GRUP. Dengan koneksi cepat dan stabil,
                         semua aktivitas online menjadi lebih mudah,
                         nyaman, dan menyenangkan.
                     </p>
-
                     <p>
                         Mulai dari belajar online, bekerja, streaming,
                         bermain game, hingga kebutuhan seluruh keluarga.
                         Semua bisa dilakukan tanpa khawatir koneksi lambat!
                     </p>
-
                     <div class="rattiong-caption">
+                    <span>
+                        <i class="fa-solid fa-wifi"
+                        style="color:#ff3d46; margin-right:8px;"></i>
+                        MBPS GRUP
                         <span>
-                            MBPS GRUP
-                            <span>Solusi Internet Cepat dan Stabil</span>
+                            <i class="fa-solid fa-bolt"
+                            style="color:#ff3d46; margin-right:5px;"></i>
+                            Solusi Internet Cepat dan Stabil
                         </span>
-                    </div>
-
+                    </span>
                 </div>
-
+                </div>
                 <!-- KEUNGGULAN -->
                 <div class="mt-30">
-
                     <ul style="list-style:none; padding:0;">
-
                         <li class="mb-15">
-                            <i class="fas fa-check-circle"
-                               style="color:#ff3d46; margin-right:10px;"></i>
+                            <i class="fa-solid fa-circle-check"
+                            style="color:#ff3d46; margin-right:10px;"></i>
                             Internet cepat dan stabil
                         </li>
-
                         <li class="mb-15">
-                            <i class="fas fa-check-circle"
-                               style="color:#ff3d46; margin-right:10px;"></i>
+                            <i class="fa-solid fa-circle-check"
+                            style="color:#ff3d46; margin-right:10px;"></i>
                             Harga paket terjangkau
                         </li>
-
                         <li class="mb-15">
-                            <i class="fas fa-check-circle"
-                               style="color:#ff3d46; margin-right:10px;"></i>
+                            <i class="fa-solid fa-circle-check"
+                            style="color:#ff3d46; margin-right:10px;"></i>
                             Cocok untuk keluarga dan bisnis
                         </li>
-
                         <li class="mb-15">
-                            <i class="fas fa-check-circle"
-                               style="color:#ff3d46; margin-right:10px;"></i>
+                            <i class="fa-solid fa-circle-check"
+                            style="color:#ff3d46; margin-right:10px;"></i>
                             Layanan pelanggan siap membantu
                         </li>
-
                     </ul>
-
                 </div>
-
                 <!-- TOMBOL PROMOSI -->
                 <div class="mt-30">
-                    <a href="#paket" class="btn header-btn">
-                        <i class="fas fa-wifi"></i>
-                        Lihat Paket WiFi
-                    </a>
+                    <a href="#paket" class="btn header-btn"><i class="fas fa-wifi"></i>Lihat Paket WiFi</a>
                 </div>
-
             </div>
-
             <!-- GAMBAR PROMOSI -->
             <div class="col-lg-5">
-
                 <div class="about-img2">
-
                     <img
                     src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
                     alt="Promosi layanan internet Fast.net">
-
                 </div>
-
             </div>
-
         </div>
-
     </div>
 </section>
-
-
 <!-- ARTIKEL PROMOSI -->
-<section class="home-blog-area">
+<section class="home-blog-area" id="blog">
     <div class="container">
-
         <div class="row justify-content-center">
             <div class="col-lg-8">
-
                 <div class="section-tittle text-center mb-35">
-
                     <span>Informasi dan Promosi</span>
-
-                    <h2>
-                        Temukan Informasi Seputar Internet
-                    </h2>
-
+                    <h2>Temukan Informasi Seputar Internet</h2>
                 </div>
             </div>
         </div>
-
         <div class="row">
-
             <!-- ARTIKEL 1 -->
             <div class="col-lg-4 col-md-6">
-
                 <div class="home-blog-single mb-30">
-
                     <div class="blog-img-cap">
-
                         <div class="blog-img">
                             <img
                             src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=85"
                             alt="Jaringan internet">
                         </div>
-
                         <div class="blog-cap">
-                            <h3>
-                                <a href="#pembelian">
-                                    Internet Cepat untuk Kebutuhan Keluarga
-                                </a>
-                            </h3>
+                            <h3><a href="#pembelian">Internet Cepat untuk Kebutuhan Keluarga</a></h3>
                             <p>Informasi Layanan</p>
                         </div>
-
                     </div>
                 </div>
             </div>
-
-
             <!-- ARTIKEL 2 -->
             <div class="col-lg-4 col-md-6">
-
                 <div class="home-blog-single mb-30">
-
                     <div class="blog-img-cap">
-
                         <div class="blog-img">
                             <img
                             src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=85"
                             alt="Perangkat jaringan WiFi">
                         </div>
-
                         <div class="blog-cap">
-                            <h3>
-                                <a href="#paket">
-                                    Pilih Paket WiFi Sesuai Kebutuhan
-                                </a>
-                            </h3>
+                            <h3><a href="#paket">Pilih Paket WiFi Sesuai Kebutuhan</a></h3>
                             <p>Tips Internet</p>
                         </div>
-
                     </div>
                 </div>
             </div>
-
-
             <!-- ARTIKEL 3 -->
             <div class="col-lg-4 col-md-6">
-
                 <div class="home-blog-single mb-30">
-
                     <div class="blog-img-cap">
-
                         <div class="blog-img">
                             <img
                             src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=85"
                             alt="Aktivitas digital dan internet">
                         </div>
-
                         <div class="blog-cap">
-                            <h3>
-                                <a href="#pembelian">
-                                    Dukung Produktivitas dengan Internet
-                                </a>
-                            </h3>
+                            <h3><a href="#pembelian">Dukung Produktivitas dengan Internet</a></h3>
                             <p>Informasi dan Promosi</p>
                         </div>
-
                     </div>
                 </div>
             </div>
-
         </div>
     </div>
 </section>
-
-
 <!-- MODAL PEMBELIAN WIFI -->
 <section class="order-section" id="pembelian">
-
     <div class="order-modal">
-
+        <!-- LOGO -->
+        <div style="text-align:center; padding:20px 20px 5px;">
+            <img src="logo.png"
+                 alt="Logo MBPS GRUP"
+                 style="width:170px; max-width:100%; height:auto;">
+        </div>
+        <!-- HEADER -->
         <div class="order-header">
             <h3>Formulir Pembelian Paket WiFi</h3>
-
             <button type="button"
                     class="close-order"
                     onclick="tutupPembelian()">
                 &times;
             </button>
         </div>
-
         <div class="order-body">
-
             <div class="order-description">
                 Isi data pemesanan Anda. Pesanan akan
                 langsung dikirim ke WhatsApp kami.
             </div>
-
             <form id="formPembelian">
-
                 <div class="form-group">
-                    <label>Nama Lengkap</label>
+                    <label for="namaPembeli">Nama Lengkap</label>
                     <input type="text"
                            id="namaPembeli"
                            placeholder="Masukkan nama lengkap"
                            required>
                 </div>
-
                 <div class="form-group">
-                    <label>Nomor WhatsApp</label>
+                    <label for="nomorPembeli">Nomor WhatsApp</label>
                     <input type="tel"
                            id="nomorPembeli"
                            placeholder="Contoh: 0812345....."
                            required>
                 </div>
-
-                <!-- PILIH PAKET -->
-                <div class="form-group">
-                <label >Pilih Paket Internet</label>
-
-                <select id="paketPembeli" required>
-                    <option value="">-- Pilih Paket WiFi --</option>
-
-                    <option value="Paket Hemat - 10 Mbps - Rp150.000">
-                        Paket Hemat - 10 Mbps - Rp150.000
-                    </option>
-
-                    <option value="Paket Favorit - 20 Mbps - Rp200.000">
-                        Paket Favorit - 20 Mbps - Rp200.000
-                    </option>
-
-                    <option value="Paket Premium - 50 Mbps - Rp300.000">
-                        Paket Premium - 50 Mbps - Rp300.000
-                    </option>
+                <!-- METODE PEMBAYARAN -->
+              <div class="form-group">
+                <label for="metodePembayaran">Metode Pembayaran</label>
+                <select id="metodePembayaran" required onchange="tampilkanPembayaran()">
+                    <option value="">-- Pilih Metode Pembayaran --</option>
+                    <option value="QRIS">QRIS</option>
+                    <option value="Transfer Bank">Transfer Bank</option>
+                    <option value="DANA">DANA</option>
+                    <option value="GoPay">GoPay</option>
+                    <option value="OVO">OVO</option>
+                    <option value="Tunai kepada Petugas">Tunai kepada Petugas</option>
                 </select>
+                <div id="detailPembayaran" style="display: none; margin-top: 15px;">
+                    <!-- Informasi pembayaran tampil di sini -->
+                </div>
             </div>
-
-            <!-- ALAMAT PEMASANGAN -->
-            <div class="form-group">
-                <label for="alamatPembeli">Alamat Pemasangan</label>
-
-                <textarea
-                    id="alamatPembeli"
-                    rows="3"
-                    placeholder="Masukkan alamat lengkap pemasangan"
-                    required></textarea>
-            </div>
-
+                <!-- WAKTU PEMBAYARAN -->
+                <div class="form-group">
+                    <label for="waktuPembayaran">Waktu Pembayaran</label>
+                    <select id="waktuPembayaran" required>
+                        <option value="">-- Pilih Waktu Pembayaran --</option>
+                        <option value="Sebelum Pemasangan">
+                            Sebelum Pemasangan
+                        </option>
+                        <option value="Setelah Pemasangan">
+                            Setelah Pemasangan
+                        </option>
+                    </select>
+                </div>
+                <!-- HANYA SATU PILIHAN PAKET -->
+                <div class="form-group">
+                    <label for="paketPembeli">Pilih Paket Internet</label>
+                    <select id="paketPembeli" required>
+                        <option value="">-- Pilih Paket WiFi --</option>
+                        <option value="Paket Hemat - 10 Mbps - Rp150.000">
+                            Paket Hemat - 10 Mbps - Rp150.000
+                        </option>
+                        <option value="Paket Favorit - 20 Mbps - Rp200.000">
+                            Paket Favorit - 20 Mbps - Rp200.000
+                        </option>
+                        <option value="Paket Premium - 50 Mbps - Rp300.000">
+                            Paket Premium - 50 Mbps - Rp300.000
+                        </option>
+                    </select>
+                </div>
+                <!-- ALAMAT PEMASANGAN -->
+                <div class="form-group">
+                    <label for="alamatPembeli">Alamat Pemasangan</label>
                     <textarea id="alamatPembeli"
                               rows="3"
                               placeholder="Masukkan alamat lengkap pemasangan"
                               required></textarea>
                 </div>
-
+                <!-- CATATAN -->
                 <div class="form-group">
-                    <label>Catatan Tambahan</label>
-
+                    <label for="catatanPembeli">Catatan Tambahan</label>
                     <textarea id="catatanPembeli"
                               rows="2"
                               placeholder="Catatan tambahan (opsional)"></textarea>
                 </div>
-
                 <button type="submit" class="whatsapp-order">
                     <i class="fab fa-whatsapp"></i>
                     Pesan Sekarang Melalui WhatsApp
                 </button>
-
             </form>
-
         </div>
-
     </div>
-
 </section>
-
-
 </main>
-<footer>
+<footer id="footer">
     <!-- Footer Start -->
     <div class="footer-area section-bg" data-background="assets/img/gallery/footer_bg.png">
         <div class="container">
-
             <!-- Brand Area Start -->
             <div class="brand-area pt-25 pb-30">
                 <div class="container">
@@ -1453,14 +1374,11 @@ section.home-blog-area {
                 </div>
             </div>
             <!-- Brand Area End -->
-
             <div class="footer-top footer-padding">
                 <div class="row d-flex justify-content-between">
-
                     <!-- Company Information -->
                     <div class="col-xl-3 col-lg-4 col-md-5 col-sm-8">
                         <div class="single-footer-caption mb-50">
-
                             <div class="footer-logo">
                                <a href="index.html">
                                     <img src="logo2_footer.png"
@@ -1468,7 +1386,6 @@ section.home-blog-area {
                                         style="width: 220px; height: auto; max-width: 100%;">
                                 </a>
                             </div>
-
                             <div class="footer-tittle">
                                 <div class="footer-pera">
                                     <p class="info1">
@@ -1478,47 +1395,28 @@ section.home-blog-area {
                                     </p>
                                 </div>
                             </div>
-
                             <div class="footer-number">
                                 <h4><span>+62 </span>822-1741-9427</h4>
                                 <p>Hubungi kami untuk berlangganan WiFi</p>
                             </div>
-
                         </div>
                     </div>
-
-                    <!-- Our Services -->
-                    <div class="col-xl-2 col-lg-2 col-md-3 col-sm-5">
-                        <div class="single-footer-caption mb-50">
-                            <div class="footer-tittle">
-                                <h4>Layanan Kami</h4>
-                                <ul>
-                                    <li><a href="#layanan">Internet Rumah</a></li>
-                                    <li><a href="#layanan">WiFi Bisnis</a></li>
-                                    <li><a href="#paket">Paket Internet</a></li>
-                                    <li><a href="#layanan">Internet Kantor</a></li>
-                                    <li><a href="#layanan">Instalasi WiFi</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
                     <!-- Quick Links -->
                     <div class="col-xl-2 col-lg-2 col-md-3 col-sm-5">
                         <div class="single-footer-caption mb-50">
                             <div class="footer-tittle">
                                 <h4>Link Cepat</h4>
                                 <ul>
-                                    <li><a href="index.html">Beranda</a></li>
-                                    <li><a href="#tentang">Tentang Kami</a></li>
-                                    <li><a href="#paket">Paket WiFi</a></li>
-                                    <li><a href="#testimoni">Testimoni</a></li>
-                                    <li><a href="#kontak">Kontak</a></li>
+                                    <li><a href="index.html">Home</a></li>
+                                    <li><a href="#about">About</a></li>
+                                    <li><a href="#paket">Package</a></li>
+                                    <li><a href="#promosi">Promosi</a></li>
+                                    <li><a href="#blog">Blog</a></li>
+                                    <li><a href="#footer">Contact</a></li>
                                 </ul>
                             </div>
                         </div>
                     </div>
-
                     <!-- Contact / Newsletter -->
                     <div class="col-xl-4 col-lg-4 col-md-6 col-sm-8">
                         <div class="single-footer-caption mb-50">
@@ -1532,44 +1430,14 @@ section.home-blog-area {
                                     </p>
                                 </div>
                             </div>
-
-                            <div class="footer-form">
-                                <div id="mc_embed_signup">
-                                    <form action="https://wa.me/6282217419427"
-                                          method="get"
-                                          target="_blank"
-                                          class="subscribe_form relative mail_part">
-
-                                        <input type="text"
-                                               name="text"
-                                               id="newsletter-form-email"
-                                               placeholder="Tanyakan Paket WiFi"
-                                               class="placeholder hide-on-focus"
-                                               onfocus="this.placeholder = ''"
-                                               onblur="this.placeholder = 'Tanyakan Paket WiFi'">
-
-                                        <div class="form-icon">
-                                            <button type="submit"
-                                                    id="newsletter-submit"
-                                                    class="email_icon newsletter-submit button-contactForm">
-                                                Hubungi
-                                            </button>
-                                        </div>
-
-                                        <div class="mt-10 info"></div>
-                                    </form>
-                                </div>
-                            </div>
+                            
                         </div>
                     </div>
-
                 </div>
             </div>
-
             <!-- Footer Bottom -->
             <div class="footer-bottom">
                 <div class="row d-flex justify-content-between align-items-center">
-
                     <div class="col-xl-9 col-lg-8">
                         <div class="footer-copy-right">
                             <p>
@@ -1582,143 +1450,338 @@ section.home-blog-area {
                             </p>
                         </div>
                     </div>
-
-                    <!-- Footer Social -->
-
                 </div>
             </div>
             <!-- Footer Bottom End -->
-
         </div>
     </div>
+    <!-- POPUP INFORMASI KEUNGGULAN -->
+<div id="infoKeunggulan" class="info-overlay"
+     onclick="tutupInfo(event)">
+
+    <div class="info-popup">
+
+        <button class="info-close" onclick="tutupInfo()">
+            &times;
+        </button>
+
+        <div class="info-icon" id="infoIcon"></div>
+
+        <h3 id="infoJudul"></h3>
+
+        <p id="infoDeskripsi"></p>
+
+        <button class="info-button" onclick="tutupInfo()">
+            Mengerti
+        </button>
+
+    </div>
+</div>
     <!-- Footer End -->
 </footer>
-
-
     <!-- Scroll Up -->
     <div id="back-top" >
         <a title="Go to Top" href="#"> <i class="fas fa-level-up-alt"></i></a>
     </div>
-
     <!-- JS here -->
 <script src="modernizr-3.5.0.min.js"></script>
 <script src="jquery-1.12.4.min.js"></script>
 <script src="popper.min.js"></script>
 <script src="bootstrap.min.js"></script>
-
 <script src="jquery.slicknav.min.js"></script>
-
 <script src="owl.carousel.min.js"></script>
 <script src="slick.min.js"></script>
-
 <script src="wow.min.js"></script>
 <script src="animated.headline.js"></script>
 <script src="jquery.magnific-popup.js"></script>
-
 <script src="gijgo.min.js"></script>
 <script src="jquery.nice-select.min.js"></script>
 <script src="jquery.sticky.js"></script>
-
 <script src="jquery.barfiller.js"></script>
-
 <script src="jquery.counterup.min.js"></script>
 <script src="waypoints.min.js"></script>
 <script src="jquery.countdown.min.js"></script>
 <script src="hover-direction-snake.min.js"></script>
-
 <script src="contact.js"></script>
 <script src="jquery.form.js"></script>
 <script src="jquery.validate.min.js"></script>
 <script src="mail-script.js"></script>
 <script src="jquery.ajaxchimp.min.js"></script>
-
 <script src="plugins.js"></script>
 <script src="main.js"></script>
-    
 <script>
-
-
+// ============================================
+// MEMILIH PAKET INTERNET
+// ============================================
 function pilihPaket(paket) {
     const modal = document.getElementById('pembelian');
-
     document.getElementById('paketPembeli').value = paket;
-
     modal.classList.add('form-active');
-
     document.body.style.overflow = 'hidden';
 }
-
+// ============================================
+// MENUTUP MODAL PEMBELIAN
+// ============================================
 function tutupPembelian() {
     const modal = document.getElementById('pembelian');
-
     modal.classList.remove('form-active');
-
     document.body.style.overflow = '';
 }
-
 // Tutup jika klik area gelap
 document.getElementById('pembelian').addEventListener('click', function(e) {
     if (e.target === this) {
         tutupPembelian();
     }
 });
-
 // Tutup dengan tombol ESC
 document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') {
         tutupPembelian();
     }
 });
-
-
-/* KIRIM PESAN KE WHATSAPP */
+// ============================================
+// MENAMPILKAN DETAIL METODE PEMBAYARAN
+// ============================================
+function tampilkanPembayaran() {
+    const metode = document.getElementById('metodePembayaran').value;
+    const detail = document.getElementById('detailPembayaran');
+    let informasi = '';
+    switch (metode) {
+        // QRIS
+        case 'QRIS':
+            informasi = `
+                <div class="payment-info">
+                    <h4><i class="fas fa-qrcode"></i> Pembayaran QRIS</h4>
+                    <p>Silakan scan kode QRIS berikut untuk melakukan pembayaran.</p>
+                    <img src="assets/img/qris.png"
+                         alt="QRIS MBPS.GRUP"
+                         style="width:200px; max-width:100%; height:auto; display:block; margin:15px auto;">
+                    <p><strong>Nama Merchant:</strong> MBPS.GRUP</p>
+                </div>
+            `;
+            break;
+        // TRANSFER BANK
+        case 'Transfer Bank':
+            informasi = `
+                <div class="payment-info">
+                    <h4><i class="fas fa-university"></i> Transfer Bank</h4>
+                    <p><strong>Nama Bank:</strong> [Nama Bank]</p>
+                    <p><strong>Nomor Rekening:</strong> [Nomor Rekening]</p>
+                    <p><strong>Atas Nama:</strong> [Nama Pemilik Rekening]</p>
+                </div>
+            `;
+            break;
+        // DANA
+        case 'DANA':
+            informasi = `
+                <div class="payment-info">
+                    <h4><i class="fas fa-wallet"></i> Pembayaran DANA</h4>
+                    <p><strong>Nomor DANA:</strong> [Nomor DANA]</p>
+                    <p><strong>Atas Nama:</strong> [Nama Pemilik]</p>
+                </div>
+            `;
+            break;
+        // GOPAY
+        case 'GoPay':
+            informasi = `
+                <div class="payment-info">
+                    <h4><i class="fas fa-wallet"></i> Pembayaran GoPay</h4>
+                    <p><strong>Nomor GoPay:</strong> [Nomor GoPay]</p>
+                    <p><strong>Atas Nama:</strong> [Nama Pemilik]</p>
+                </div>
+            `;
+            break;
+        // OVO
+        case 'OVO':
+            informasi = `
+                <div class="payment-info">
+                    <h4><i class="fas fa-wallet"></i> Pembayaran OVO</h4>
+                    <p><strong>Nomor OVO:</strong> [Nomor OVO]</p>
+                    <p><strong>Atas Nama:</strong> [Nama Pemilik]</p>
+                </div>
+            `;
+            break;
+        // TUNAI
+        case 'Tunai kepada Petugas':
+            informasi = `
+                <div class="payment-info">
+                    <h4><i class="fas fa-money-bill-wave"></i> Pembayaran Tunai</h4>
+                    <p>Pembayaran dilakukan secara langsung kepada petugas MBPS.GRUP.</p>
+                    <p>Silakan lakukan pembayaran saat pemasangan atau sesuai kesepakatan dengan admin.</p>
+                </div>
+            `;
+            break;
+        default:
+            informasi = '';
+            break;
+    }
+    detail.innerHTML = informasi;
+    detail.style.display = informasi ? 'block' : 'none';
+}
+// ============================================
+// KIRIM PESAN PEMESANAN KE WHATSAPP
+// ============================================
 document.getElementById('formPembelian').addEventListener('submit', function(e) {
-
     e.preventDefault();
-
+    // DATA PELANGGAN
     const nama = document.getElementById('namaPembeli').value.trim();
     const nomor = document.getElementById('nomorPembeli').value.trim();
     const paket = document.getElementById('paketPembeli').value;
     const alamat = document.getElementById('alamatPembeli').value.trim();
     const catatan = document.getElementById('catatanPembeli').value.trim();
-
-    if (!nama || !nomor || !paket || !alamat) {
-        alert('Mohon lengkapi data pemesanan!');
+    // DATA PEMBAYARAN
+    const metodePembayaran = document.getElementById('metodePembayaran').value;
+    const waktuPembayaran = document.getElementById('waktuPembayaran').value;
+    // VALIDASI
+    if (!nama || !nomor || !paket || !alamat || !metodePembayaran || !waktuPembayaran) {
+        alert('Mohon lengkapi semua data pemesanan dan pembayaran!');
         return;
     }
 
+    // PESAN WHATSAPP
     const pesan =
-`*PEMESANAN INTERNET MBPS.GRUP*
+`🌐 *FORMULIR PERMOHONAN BERLANGGANAN INTERNET*
+━━━━━━━━━━━━━━━━━━
 
-Halo, saya ingin berlangganan internet.
+Assalamu'alaikum Wr. Wb.
 
-*DATA PELANGGAN*
-Nama: ${nama}
-Nomor WhatsApp: ${nomor}
+Halo Admin *MBPS.GRUP* 👋
 
-*PAKET PILIHAN*
+Dengan hormat, saya ingin mengajukan permohonan pemasangan dan berlangganan layanan internet dari MBPS.GRUP.
+
+Berikut data diri dan paket internet yang ingin saya pilih:
+
+👤 *DATA CALON PELANGGAN*
+━━━━━━━━━━━━━━━━━━
+• Nama Lengkap: ${nama}
+• Nomor WhatsApp: ${nomor}
+
+📦 *PAKET INTERNET PILIHAN*
+━━━━━━━━━━━━━━━━━━
 ${paket}
 
-*ALAMAT PEMASANGAN*
+💳 *INFORMASI PEMBAYARAN*
+━━━━━━━━━━━━━━━━━━
+• Metode Pembayaran: ${metodePembayaran}
+• Waktu Pembayaran: ${waktuPembayaran}
+
+📍 *ALAMAT PEMASANGAN*
+━━━━━━━━━━━━━━━━━━
 ${alamat}
 
-*CATATAN*
-${catatan || '-'}
+📝 *CATATAN TAMBAHAN*
+━━━━━━━━━━━━━━━━━━
+${catatan || 'Tidak ada catatan tambahan.'}
 
-Mohon informasi lebih lanjut mengenai pemasangan internet.
+━━━━━━━━━━━━━━━━━━
+🙏 *PERMOHONAN INFORMASI*
 
-Terima kasih.`;
+Besar harapan saya agar Admin MBPS.GRUP dapat memberikan informasi lebih lanjut mengenai:
 
-    /* GANTI DENGAN NOMOR WHATSAPP ADMIN */
+1. Ketersediaan jaringan di lokasi pemasangan.
+2. Prosedur dan jadwal pemasangan.
+3. Biaya instalasi serta ketentuan berlangganan.
+4. Informasi rekening, QRIS, atau pembayaran sesuai metode yang dipilih.
+5. Konfirmasi pembayaran dan jadwal pemasangan.
+
+Saya berharap dapat segera menikmati layanan internet dari *MBPS.GRUP*.
+
+Terima kasih atas waktu, perhatian, dan pelayanan yang diberikan.
+
+Hormat saya,
+*Calon Pelanggan MBPS.GRUP*.
+
+Wassalamu'alaikum Wr. Wb.
+━━━━━━━━━━━━━━━━━━
+🌐 *MBPS.GRUP*
+Solusi Internet Cepat, Stabil, dan Terpercaya.`;
+    // NOMOR WHATSAPP ADMIN
     const nomorAdmin = '6282217419427';
-
+    // MEMBUKA WHATSAPP
     const url = 'https://wa.me/' + nomorAdmin +
                 '?text=' + encodeURIComponent(pesan);
-
     window.open(url, '_blank');
+});
+
+// ========================================
+// INFORMASI KEUNGGULAN MBPS.GRUP
+// ========================================
+
+const informasiKeunggulan = {
+
+    jaringan: {
+        judul: "Jangkauan Jaringan",
+        ikon: '<i class="bi bi-broadcast-pin"></i>',
+        deskripsi: "MBPS.GRUP berupaya menyediakan layanan internet dengan jangkauan jaringan yang terus dikembangkan. Kami membantu pelanggan mendapatkan informasi ketersediaan jaringan dan layanan pemasangan sesuai lokasi."
+    },
+
+    pelanggan: {
+        judul: "Dukungan Pelanggan",
+        ikon: '<i class="bi bi-headset"></i>',
+        deskripsi: "Kami menyediakan layanan komunikasi pelanggan untuk membantu menjawab pertanyaan, menerima konsultasi paket internet, serta menangani laporan gangguan dan kendala layanan."
+    },
+
+    harga: {
+        judul: "Harga Bersahabat",
+        ikon: '<i class="bi bi-wallet2"></i>',
+        deskripsi: "MBPS.GRUP menyediakan pilihan paket internet dengan harga yang dapat disesuaikan dengan kebutuhan pelanggan. Tersedia pilihan paket Hemat, Favorit, dan Premium."
+    },
+
+    internet: {
+        judul: "Internet Cepat",
+        ikon: '<i class="bi bi-wifi"></i>',
+        deskripsi: "Nikmati layanan internet untuk mendukung aktivitas sehari-hari seperti browsing, belajar online, bekerja, streaming, dan kebutuhan digital lainnya."
+    }
+
+};
+
+
+// MENAMPILKAN POPUP
+function tampilkanInfo(kategori) {
+
+    const data = informasiKeunggulan[kategori];
+
+    if (!data) return;
+
+    document.getElementById('infoIcon').innerHTML = data.ikon;
+    document.getElementById('infoJudul').textContent = data.judul;
+    document.getElementById('infoDeskripsi').textContent = data.deskripsi;
+
+    document.getElementById('infoKeunggulan').style.display = 'flex';
+
+    document.body.style.overflow = 'hidden';
+}
+
+
+// MENUTUP POPUP
+function tutupInfo(event) {
+
+    const popup = document.getElementById('infoKeunggulan');
+
+    if (event && event.target !== popup) {
+        return;
+    }
+
+    popup.style.display = 'none';
+
+    document.body.style.overflow = '';
+}
+
+
+// TUTUP DENGAN ESC
+document.addEventListener('keydown', function(event) {
+
+    if (event.key === 'Escape') {
+        const popup = document.getElementById('infoKeunggulan');
+
+        if (popup.style.display === 'flex') {
+            popup.style.display = 'none';
+            document.body.style.overflow = '';
+        }
+    }
 
 });
 
 </script>
-    </body>
+</body>
 </html>
