@@ -793,6 +793,135 @@
         transform: translateY(0) scale(1);
     }
 }
+            
+/* ==========================================
+   ANIMASI WEBSITE PROMOSI MBPS.GRUP
+========================================== */
+
+/* ANIMASI KIRI KE KANAN */
+.slide-kiri-kanan {
+    animation: slideKiriKanan 1.2s ease-out both;
+}
+
+@keyframes slideKiriKanan {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ANIMASI KANAN KE KIRI */
+.slide-kanan-kiri {
+    animation: slideKananKiri 1.2s ease-out both;
+}
+
+@keyframes slideKananKiri {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ANIMASI BAWAH KE ATAS */
+.slide-bawah {
+    animation: slideBawah 1.2s ease-out both;
+}
+
+@keyframes slideBawah {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ANIMASI ATAS KE BAWAH */
+.slide-atas {
+    animation: slideAtas 1.2s ease-out both;
+}
+
+@keyframes slideAtas {
+    from {
+        opacity: 0;
+        transform: translateY(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ANIMASI MEMBESAR */
+.zoom-in {
+    animation: zoomIn 1s ease-out both;
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ANIMASI BERDENYUT */
+.animasi-pulse {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.06);
+    }
+}
+
+/* JEDA ANIMASI */
+.delay-1 {
+    animation-delay: .2s;
+}
+
+.delay-2 {
+    animation-delay: .4s;
+}
+
+.delay-3 {
+    animation-delay: .6s;
+}
+
+.delay-4 {
+    animation-delay: .8s;
+}
+
+/* MENGHORMATI PENGATURAN REDUKSI GERAK */
+@media (prefers-reduced-motion: reduce) {
+    .slide-kiri-kanan,
+    .slide-kanan-kiri,
+    .slide-bawah,
+    .slide-atas,
+    .zoom-in,
+    .animasi-pulse {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+    }
+}
         </style>
     </head>
     <body>
@@ -884,7 +1013,7 @@
             <div class="container">
                 <div class="row">
                     <div class="col-xl-7 col-lg-8 col-md-10">
-                        <div class="hero__caption">
+                        <div class="hero__caption slide-kiri-kanan">
                             <span style="color:white;font-weight:bold">INTERNET SERVICE MBPS GRUP</span>
                             <h1 style="color:white">Internet Cepat, Harga Bersahabat!</h1>
                             <p style="color:white">
@@ -906,14 +1035,14 @@
     <div class="container">
         <div class="row align-items-center">
             <div class="col-lg-5 col-md-6">
-                <div class="about-img">
+                <div class="about-img slide-kanan-kiri">
                     <img
                     src="https://images.unsplash.com/photo-1606904825846-647eb07f5be2?auto=format&fit=crop&w=900&q=85"
                     alt="Router WiFi MBPS GRUP">
                 </div>
             </div>
             <div class="col-lg-6 col-md-6">
-                <div class="about-caption">
+                <div class="about-caption slide-kiri-kanan delay-1">
                     <div class="section-tittle">
                         <span>Tentang MBPS GRUP</span>
                         <h2>Solusi Internet untuk Rumah dan Bisnis</h2>
@@ -935,7 +1064,7 @@
     <div class="container">
         <div class="row align-items-center">
             <div class="col-lg-6">
-                <div class="section-tittle">
+                <div class="section-tittle slide-kiri-kanan">
                     <span>Keunggulan Kami</span>
                     <h2>Nikmati Pengalaman Internet yang Lebih Baik</h2>
                     <p>Pilihan layanan internet untuk menunjang
@@ -946,7 +1075,7 @@
             <div class="col-lg-6">
             <div class="row">
                 <div class="col-6">
-                    <div class="single-services mb-30 text-center"
+                    <div class="single-services mb-30 text-center slide-bawah">
                         onclick="tampilkanInfo('jaringan')"
                         role="button" tabindex="0">
                         <i class="bi bi-broadcast-pin"></i>
@@ -991,7 +1120,7 @@
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-8">
-                <div class="section-tittle text-center mb-35">
+                <div class="section-tittle text-center mb-35 slide-bawah">
                     <span>Pilihan Paket Internet</span>
                     <h2>Pilih Paket WiFi Sesuai Kebutuhan Anda</h2>
                     <p>Berbagai pilihan paket internet dengan harga
@@ -1002,7 +1131,7 @@
         <div class="row">
             <!-- PAKET 1 -->
             <div class="col-xl-4 col-lg-4 col-md-6 mb-30">
-                <div class="single-card text-center">
+               <div class="single-card text-center slide-kiri-kanan">
                     <div class="package-image">
                         <img
                         src="https://images.unsplash.com/photo-1606904825846-647eb07f5be2?auto=format&fit=crop&w=800&q=85"
@@ -1032,7 +1161,7 @@
             </div>
             <!-- PAKET 2 -->
             <div class="col-xl-4 col-lg-4 col-md-6 mb-30">
-                <div class="single-card text-center">
+                <div class="single-card text-center slide-bawah delay-1">
                     <div class="package-image">
                         <img
                         src="https://www.idn.id/wp-content/uploads/2026/01/Featured-image-artikel-wifi-kantor-1536x960.jpg"
@@ -1062,7 +1191,7 @@
             </div>
             <!-- PAKET 3 -->
             <div class="col-xl-4 col-lg-4 col-md-6 mb-30">
-                <div class="single-card text-center">
+                <div class="single-card text-center slide-kanan-kiri delay-2">
                     <div class="package-image">
                         <img
                         src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=85"
@@ -1117,11 +1246,11 @@
         <div class="row align-items-center">
             <!-- KONTEN PROMOSI -->
             <div class="col-lg-6">
-                <div class="section-tittle mb-30">
+                <div class="section-tittle mb-30 slide-kiri-kanan">
                     <span>Promo Spesial MBPS GRUP</span>
                     <h2>Internet Cepat, Harga Bersahabat!</h2>
                 </div>
-                <div class="testimonial-caption">
+                <div class="testimonial-caption slide-kiri-kanan delay-1">
                     <p>Nikmati pengalaman internet tanpa batas bersama
                         MBPS GRUP. Dengan koneksi cepat dan stabil,
                         semua aktivitas online menjadi lebih mudah,
@@ -1174,7 +1303,7 @@
             </div>
             <!-- GAMBAR PROMOSI -->
             <div class="col-lg-5">
-                <div class="about-img2">
+                <div class="about-img2 slide-kanan-kiri">
                     <img
                     src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
                     alt="Promosi layanan internet MBPS GRUP">
@@ -1197,7 +1326,7 @@
         <div class="row">
             <!-- ARTIKEL 1 -->
             <div class="col-lg-4 col-md-6">
-                <div class="home-blog-single mb-30">
+                <div class="home-blog-single mb-30 slide-kiri-kanan">
                     <div class="blog-img-cap">
                         <div class="blog-img">
                             <img
@@ -1213,7 +1342,7 @@
             </div>
             <!-- ARTIKEL 2 -->
             <div class="col-lg-4 col-md-6">
-                <div class="home-blog-single mb-30">
+                <div class="home-blog-single mb-30 slide-bawah delay-1">
                     <div class="blog-img-cap">
                         <div class="blog-img">
                             <img
@@ -1229,7 +1358,7 @@
             </div>
             <!-- ARTIKEL 3 -->
             <div class="col-lg-4 col-md-6">
-                <div class="home-blog-single mb-30">
+                <div class="home-blog-single mb-30 slide-kanan-kiri delay-2">
                     <div class="blog-img-cap">
                         <div class="blog-img">
                             <img
@@ -1342,7 +1471,7 @@
                               rows="2"
                               placeholder="Catatan tambahan (opsional)"></textarea>
                 </div>
-                <button type="submit" class="whatsapp-order">
+                    <button type="submit" class="whatsapp-order animasi-pulse">
                     <i class="fab fa-whatsapp"></i>
                     Pesan Sekarang Melalui WhatsApp
                 </button>
