@@ -1058,7 +1058,7 @@
                     </div>
                     <div class="card-top">
                         <p>Paket Hemat</p>
-                        <h4>Internet Hemat</h4>
+                        <h4>Internet Keluarga</h4>
                     </div>
                     <div class="card-mid">
                         <h4>Rp150.000 <span>/ bulan</span></h4>
@@ -1089,7 +1089,7 @@
                     </div>
                     <div class="card-top">
                         <p>Paket Favorit</p>
-                        <h4>Internet Keluarga </h4>
+                        <h4>Internet Keluarga Plus</h4>
                     </div>
                     <div class="card-mid">
                         <h4>Rp200.000 <span>/ bulan</span></h4>
@@ -1120,7 +1120,7 @@
                     </div>
                     <div class="card-top">
                         <p>Paket Premium</p>
-                        <h4>Internet Bisnis</h4>
+                        <h4>Internet Super Cepat</h4>
                     </div>
                     <div class="card-mid">
                         <h4>Rp300.000 <span>/ bulan</span></h4>
@@ -1372,13 +1372,13 @@
                     <select id="paketPembeli" required>
                         <option value="">-- Pilih Paket WiFi --</option>
                         <option value="Paket Hemat - 10 Mbps - Rp150.000">
-                            Paket Hemat - 8 Mbps - Rp150.000
+                            Paket Hemat - 10 Mbps - Rp150.000
                         </option>
                         <option value="Paket Favorit - 20 Mbps - Rp200.000">
-                            Paket Favorit - 12 Mbps - Rp200.000
+                            Paket Favorit - 20 Mbps - Rp200.000
                         </option>
                         <option value="Paket Premium - 50 Mbps - Rp300.000">
-                            Paket Premium - 15 Mbps - Rp300.000
+                            Paket Premium - 50 Mbps - Rp300.000
                         </option>
                     </select>
                 </div>
@@ -1390,6 +1390,29 @@
                               placeholder="Masukkan alamat lengkap pemasangan"
                               required></textarea>
                 </div>
+
+                <!-- BAGIKAN LOKASI PELANGGAN -->
+                <div class="form-group">
+                    <label>Lokasi Pemasangan (GPS)</label>
+
+                    <button type="button"
+                            id="btnLokasi"
+                            class="whatsapp-order"
+                            style="background:#087ee5;"
+                            onclick="bagikanLokasi()">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Bagikan Lokasi Saya
+                    </button>
+
+                    <p id="statusLokasi"
+                    style="font-size:13px; margin-top:10px;">
+                        Tekan tombol untuk membagikan lokasi pemasangan.
+                    </p>
+
+                    <input type="hidden" id="koordinatLokasi">
+                    <input type="hidden" id="linkLokasi">
+                </div>
+
                 <!-- CATATAN -->
                 <div class="form-group">
                     <label for="catatanPembeli">Catatan Tambahan</label>
@@ -1628,7 +1651,7 @@ function tampilkanPembayaran() {
                 <div class="payment-info">
                     <h4><i class="fas fa-university"></i> Transfer Bank</h4>
                     <p><strong>Nama Bank:</strong> [BNI]</p>
-                    <p><strong>Nomor Rekening:</strong> [1906179118]</p>
+                    <p><strong>Nomor Rekening:</strong> [1906179181]</p>
                     <p><strong>Atas Nama:</strong> [AZWAR ANAS]</p>
                 </div>
             `;
@@ -1671,6 +1694,7 @@ document.getElementById('formPembelian').addEventListener('submit', function(e) 
     const nomor = document.getElementById('nomorPembeli').value.trim();
     const paket = document.getElementById('paketPembeli').value;
     const alamat = document.getElementById('alamatPembeli').value.trim();
+    const lokasi = document.getElementById('linkLokasi').value;
     const catatan = document.getElementById('catatanPembeli').value.trim();
     // DATA PEMBAYARAN
     const metodePembayaran = document.getElementById('metodePembayaran').value;
@@ -1711,6 +1735,10 @@ ${paket}
 📍 *ALAMAT PEMASANGAN*
 ━━━━━━━━━━━━━━━━━━
 ${alamat}
+
+📍 *LOKASI GPS PEMASANGAN*
+━━━━━━━━━━━━━━━━━━
+${lokasi || 'Lokasi belum dibagikan.'}
 
 📝 *CATATAN TAMBAHAN*
 ━━━━━━━━━━━━━━━━━━
@@ -1824,6 +1852,72 @@ document.addEventListener('keydown', function(event) {
     }
 
 });
+
+// ============================================
+// BAGIKAN LOKASI GPS PELANGGAN
+// ============================================
+function bagikanLokasi() {
+
+    const status = document.getElementById('statusLokasi');
+    const tombol = document.getElementById('btnLokasi');
+
+    if (!navigator.geolocation) {
+        status.textContent = 'Browser tidak mendukung GPS.';
+        return;
+    }
+
+    tombol.disabled = true;
+    status.textContent = 'Sedang mengambil lokasi Anda...';
+
+    navigator.geolocation.getCurrentPosition(
+
+        function(position) {
+
+            const latitude = position.coords.latitude;
+            const longitude = position.coords.longitude;
+
+            const koordinat = latitude + ', ' + longitude;
+
+            const link = 'https://www.google.com/maps?q='
+                         + latitude + ',' + longitude;
+
+            document.getElementById('koordinatLokasi').value = koordinat;
+            document.getElementById('linkLokasi').value = link;
+
+            status.innerHTML =
+                '<span style="color:green;">'
+                + '✓ Lokasi berhasil ditemukan.'
+                + '</span><br>'
+                + '<a href="' + link + '" target="_blank">'
+                + 'Lihat Lokasi di Google Maps'
+                + '</a>';
+
+            tombol.disabled = false;
+        },
+
+        function(error) {
+
+            let pesan = 'Gagal mendapatkan lokasi.';
+
+            if (error.code === 1) {
+                pesan = 'Izin lokasi ditolak. Aktifkan izin lokasi browser.';
+            } else if (error.code === 2) {
+                pesan = 'Lokasi tidak tersedia.';
+            } else if (error.code === 3) {
+                pesan = 'Waktu mengambil lokasi habis. Silakan coba lagi.';
+            }
+
+            status.textContent = pesan;
+            tombol.disabled = false;
+        },
+
+        {
+            enableHighAccuracy: true,
+            timeout: 15000,
+            maximumAge: 0
+        }
+    );
+}
 
 </script>
 </body>
